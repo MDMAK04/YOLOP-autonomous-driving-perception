@@ -154,7 +154,7 @@ def detect(cfg,opt):
                 vid_writer = cv2.VideoWriter(save_path, cv2.VideoWriter_fourcc(*fourcc), fps, (w, h))
             vid_writer.write(img_det)
             cv2.imshow("YOLOP Live", img_det)
-                if cv2.waitKey(1) & 0xFF == ord('q'):
+            if cv2.waitKey(1) & 0xFF == ord('q'):
                     break
         
         else:
