@@ -3,7 +3,6 @@
 **Étude, reproduction expérimentale et intégration d'un module d'attention CBAM**
 
 Projet Smart Car · Master Machine Learning Avancé et Intelligence Multimédia (MLAIM-IM)  
-Université Sidi Mohamed Ben Abdellah — Faculté des Sciences Dhar El Mahraz, Fès
 
 **Réalisé par :** EL-MAKHLOUFY Salah Eddine et EL-MAKHLOUFI Mohammed  
 **Encadré par :** Prof. Afaf Bouhoute
