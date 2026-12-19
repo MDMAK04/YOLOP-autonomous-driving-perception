@@ -139,5 +139,3 @@ Les résultats bruts sont consultables dans [metrics.csv](results/metrics.csv) ;
 - Wu et al., *YOLOP: You Only Look Once for Panoptic Driving Perception*, [article](https://arxiv.org/abs/2108.11250) · [code original](https://github.com/hustvl/YOLOP).
 - Woo et al., *CBAM: Convolutional Block Attention Module*, ECCV 2018, [article](https://arxiv.org/abs/1807.06521).
 - Yu et al., *BDD100K: A Diverse Driving Dataset for Heterogeneous Multitask Learning*, CVPR 2020, [article](https://arxiv.org/abs/1805.04687) · [dataset](https://bdd-data.berkeley.edu/).
-
-Ce dépôt est une adaptation académique de YOLOP. Le crédit de l'architecture et du code originaux revient à leurs auteurs respectifs.
